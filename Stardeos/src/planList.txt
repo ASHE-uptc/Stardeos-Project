@@ -1,0 +1,4 @@
+1,Basic,1,480p
+2,Standard,2,720p
+3,Premium,4,1080p
+4,Ultra,6,4K
